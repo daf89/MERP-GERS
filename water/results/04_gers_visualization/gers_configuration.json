@@ -1,0 +1,26 @@
+{
+    "dataset": "Water Potability",
+    "evaluation_population": "VALIDATION",
+    "x_axis": "Robustness",
+    "y_axis": "Stability",
+    "bubble_area": "Importance",
+    "bubble_area_normalization": "Dataset maximum",
+    "color": "Intervention agreement",
+    "color_scale": "Viridis",
+    "color_limits": [
+        -1,
+        1
+    ],
+    "x_limits": [
+        0.45,
+        1.15
+    ],
+    "y_limits": [
+        0.25,
+        1.05
+    ],
+    "envelope": "Marginal standard deviations",
+    "confidence_interval": false,
+    "explanatory_profiles": false,
+    "composite_score": false
+}

@@ -1,0 +1,32 @@
+{
+    "bootstrap_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "bootstrap_method": "Stratified sampling with replacement",
+    "bootstrap_seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+    ],
+    "n_models": 5,
+    "fixed_tree_count": 72,
+    "model_parameters": {
+        "iterations": 72,
+        "learning_rate": 0.03,
+        "depth": 6,
+        "l2_leaf_reg": 3,
+        "loss_function": "Logloss",
+        "eval_metric": "AUC",
+        "random_seed": 42,
+        "task_type": "CPU",
+        "thread_count": 1,
+        "allow_writing_files": false,
+        "verbose": false,
+        "use_best_model": false
+    },
+    "early_stopping": false,
+    "reference_model_in_dispersion": false,
+    "shap_sd_ddof": 1,
+    "test_used": false
+}

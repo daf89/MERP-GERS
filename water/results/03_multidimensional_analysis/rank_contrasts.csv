@@ -1,0 +1,10 @@
+feature,rank_I,rank_R,rank_S,rank_A,rank_A_minus_rank_I,rank_R_minus_rank_I,rank_S_minus_rank_I
+ph,1,1,1,5,4,0,0
+Sulfate,2,3,2,9,7,1,0
+Chloramines,3,4,4,7,4,1,1
+Solids,4,6,3,1,-3,2,-1
+Hardness,5,2,5,6,1,-3,0
+Organic_carbon,6,9,6,3,-3,3,0
+Conductivity,7,7,7,8,1,0,0
+Turbidity,8,8,8,2,-6,0,0
+Trihalomethanes,9,5,9,4,-5,-4,0

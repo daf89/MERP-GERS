@@ -1,0 +1,24 @@
+{
+    "dataset": "Water Potability",
+    "robustness_levels": [
+        0.01,
+        0.03,
+        0.05
+    ],
+    "reference_methods": [
+        "Median",
+        "Mean",
+        "Q25",
+        "Q75"
+    ],
+    "reference_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "observed_only_agreement": true,
+    "observed_definition": "Initially non-missing values",
+    "effective_perturbation_intensity": "Mean absolute input change as percentage of TRAIN IQR",
+    "agreement_range": "Computed across four reference values on complete VAL",
+    "model_retrained": false,
+    "main_reference": "Median",
+    "reference_selected_based_on_best_agreement": false,
+    "test_used": false
+}

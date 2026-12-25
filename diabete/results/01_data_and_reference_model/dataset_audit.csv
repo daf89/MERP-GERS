@@ -1,0 +1,10 @@
+Feature,Data_Type,Missing_Values,Zero_Values,Unique_Values
+Pregnancies,int64,0,111,17
+Glucose,int64,0,0,135
+BloodPressure,float64,0,0,47
+SkinThickness,int64,0,0,50
+Insulin,float64,0,0,187
+BMI,float64,0,0,247
+DiabetesPedigreeFunction,float64,0,0,517
+Age,int64,0,0,52
+Outcome,int64,0,500,2

@@ -1,0 +1,13 @@
+{
+    "dataset": "Water Potability",
+    "observations": 3276,
+    "features": 9,
+    "target": "Potability",
+    "duplicate_rows": 0,
+    "missing_values": 1434,
+    "class_0": 1998,
+    "class_1": 1278,
+    "dataset_sha256": "904004bde729bfe3d2e195f46343bceead09e32a0eb95bb8184e7e20e029b2bf",
+    "preprocessing_applied": false,
+    "missing_value_strategy": "Native XGBoost missing value handling"
+}

@@ -1,0 +1,32 @@
+{
+    "dataset": "Diabetes",
+    "language": "English",
+    "evaluation_population": "VALIDATION",
+    "plotly_version": "6.3.0",
+    "standalone_html": true,
+    "internet_required": false,
+    "feature_selection": true,
+    "selectable_dispersion_envelopes": true,
+    "feature_rankings": true,
+    "robustness_sensitivity": true,
+    "effective_perturbation_intensity": true,
+    "agreement_sensitivity": true,
+    "diagnosis_export": true,
+    "llm_assisted_interpretations": true,
+    "dynamic_llm_calls": false,
+    "explanatory_profiles": false,
+    "composite_score": false,
+    "color_scale": "Viridis",
+    "color_limits": [
+        -1,
+        1
+    ],
+    "x_limits": [
+        0.45,
+        1.15
+    ],
+    "y_limits": [
+        0.25,
+        1.05
+    ]
+}

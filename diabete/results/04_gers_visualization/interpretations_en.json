@@ -1,0 +1,81 @@
+{
+    "dataset": "Diabetes",
+    "population": "VALIDATION",
+    "generation_method": "Pre-authored LLM-assisted interpretations",
+    "scientific_status": "Exploratory and not independently validated",
+    "runtime_llm_calls": false,
+    "interpretations": {
+        "Insulin": {
+            "positive": "Insulin has the highest SHAP importance and the highest retraining stability.",
+            "warning": "Despite its dominant contribution, Insulin has the lowest intervention agreement.",
+            "interpretation": "The model assigns substantial importance to Insulin. However, the ordering of its absolute SHAP contributions agrees weakly with the ordering of prediction changes under the selected intervention. Importance and intervention agreement therefore provide distinct information.",
+            "suggestions": [
+                "Compare alternative intervention reference values.",
+                "Investigate zero-coded measurements and examine individual attribution and prediction changes."
+            ]
+        },
+        "Glucose": {
+            "positive": "Glucose ranks second in importance and robustness.",
+            "warning": "Its retraining stability and intervention agreement are less prominent than its robustness.",
+            "interpretation": "Glucose explanations are relatively resistant to the tested input perturbations. Nevertheless, robustness does not guarantee equivalent stability after retraining or agreement under intervention.",
+            "suggestions": [
+                "Compare individual SHAP contributions with intervention-induced prediction changes.",
+                "Investigate agreement under alternative intervention references."
+            ]
+        },
+        "SkinThickness": {
+            "positive": "SkinThickness ranks third in importance and retraining stability.",
+            "warning": "The effective perturbation magnitude exceeds the nominal perturbation intensity.",
+            "interpretation": "The interpretation of robustness must account for the discrete measurement scale and the effective perturbations applied. Intervention agreement also depends on the selected reference.",
+            "suggestions": [
+                "Compare nominal and effective perturbation intensities.",
+                "Examine the sensitivity of intervention agreement and the handling of zero-coded measurements."
+            ]
+        },
+        "BMI": {
+            "positive": "BMI has the highest robustness and intervention agreement, together with relatively high stability.",
+            "warning": "Its intervention agreement depends on the selected reference value.",
+            "interpretation": "Although BMI is less important than Insulin and Glucose according to SHAP, it exhibits stronger robustness and median-based intervention agreement. This illustrates why importance alone is insufficient to characterize explanation reliability.",
+            "suggestions": [
+                "Compare median-based and lower-quartile interventions.",
+                "Investigate whether this contrast persists in another validation sample."
+            ]
+        },
+        "DiabetesPedigreeFunction": {
+            "positive": "This variable ranks third in robustness and second in median-based intervention agreement.",
+            "warning": "Agreement decreases under some alternative intervention references.",
+            "interpretation": "Its SHAP attribution ranking is relatively aligned with the intervention-effect ranking under the median reference. This result should nevertheless be interpreted within the intervention protocol.",
+            "suggestions": [
+                "Compare median and lower-quartile references.",
+                "Check the consistency of the result after changing the validation sample."
+            ]
+        },
+        "Age": {
+            "positive": "Age ranks third in median-based intervention agreement.",
+            "warning": "Age has the lowest retraining stability.",
+            "interpretation": "Age illustrates the distinction between intervention agreement and explanation stability. Attributions may agree with the intervention effects while remaining sensitive to retraining.",
+            "suggestions": [
+                "Examine attribution variability across bootstrap models.",
+                "Investigate the effective perturbation intensity and the sensitivity to reference selection."
+            ]
+        },
+        "Pregnancies": {
+            "positive": "Its retraining stability ranks higher than its robustness.",
+            "warning": "Pregnancies has the lowest robustness and the largest robustness dispersion.",
+            "interpretation": "The relatively low robustness may partly reflect the discrete measurement scale and the perturbation protocol. The same effective intensity across nominal levels limits their differentiation.",
+            "suggestions": [
+                "Examine the actual perturbation magnitudes for this discrete variable.",
+                "Inspect observations with the largest SHAP changes."
+            ]
+        },
+        "BloodPressure": {
+            "positive": "BloodPressure has relatively stronger intervention agreement than its importance ranking suggests.",
+            "warning": "It exhibits the largest stability dispersion.",
+            "interpretation": "A smaller average SHAP contribution does not necessarily imply weak intervention agreement. The stability dispersion also indicates heterogeneity that is not visible in the aggregate stability score alone.",
+            "suggestions": [
+                "Examine attribution variability across bootstrap models.",
+                "Investigate effective perturbations and the representation of zero-coded measurements."
+            ]
+        }
+    }
+}

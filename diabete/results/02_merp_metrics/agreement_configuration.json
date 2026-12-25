@@ -1,0 +1,29 @@
+{
+    "reference_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "reference_method": "Median",
+    "positive_only_sentinel_features": [
+        "BMI",
+        "BloodPressure",
+        "Glucose",
+        "Insulin",
+        "SkinThickness"
+    ],
+    "reference_values": {
+        "Pregnancies": 3.0,
+        "Glucose": 115.5,
+        "BloodPressure": 72.0,
+        "SkinThickness": 28.0,
+        "Insulin": 102.5,
+        "BMI": 32.0,
+        "DiabetesPedigreeFunction": 0.3825,
+        "Age": 29.0
+    },
+    "model_output": "RawFormulaVal",
+    "correlation_method": "Spearman",
+    "absolute_SHAP_values": true,
+    "absolute_model_delta": true,
+    "model_retrained": false,
+    "SHAP_recomputed_after_intervention": false,
+    "test_used": false
+}

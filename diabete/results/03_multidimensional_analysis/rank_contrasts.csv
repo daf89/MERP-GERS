@@ -1,0 +1,9 @@
+feature,rank_I,rank_R,rank_S,rank_A,rank_A_minus_rank_I,rank_R_minus_rank_I,rank_S_minus_rank_I
+Insulin,1,4,1,8,7,3,0
+Glucose,2,2,6,5,3,0,4
+SkinThickness,3,6,3,6,3,3,0
+BMI,4,1,2,1,-3,-3,-2
+DiabetesPedigreeFunction,5,3,4,2,-3,-2,-1
+Age,6,7,8,3,-3,1,2
+Pregnancies,7,8,5,7,0,1,-2
+BloodPressure,8,5,7,4,-4,-3,-1

@@ -1,0 +1,11 @@
+{
+    "dataset": "Diabetes",
+    "observations": 768,
+    "features": 8,
+    "target": "Outcome",
+    "duplicate_rows": 0,
+    "missing_values": 0,
+    "dataset_sha256": "e25ebf48cce3c03cacbbdd007e356ad0a2f7818747cf471f79371f9753869697",
+    "preprocessing_applied": false,
+    "upstream_preprocessing": "Not established"
+}

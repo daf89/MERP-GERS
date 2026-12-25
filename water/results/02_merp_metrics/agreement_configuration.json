@@ -1,0 +1,25 @@
+{
+    "dataset": "Water Potability",
+    "reference_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "reference_method": "Observed TRAIN median",
+    "reference_values": {
+        "ph": 7.031761612177098,
+        "Hardness": 197.4604694131885,
+        "Solids": 20784.56786015565,
+        "Chloramines": 7.108190294038022,
+        "Sulfate": 333.06765179567105,
+        "Conductivity": 424.461151952724,
+        "Organic_carbon": 14.175316537284402,
+        "Trihalomethanes": 66.6716171510681,
+        "Turbidity": 3.965993969608624
+    },
+    "model_output": "Raw margin",
+    "correlation_method": "Spearman",
+    "absolute_SHAP_values": true,
+    "absolute_model_delta": true,
+    "missing_policy": "Replace missing entries during intervention",
+    "model_retrained": false,
+    "SHAP_recomputed_after_intervention": false,
+    "test_used": false
+}

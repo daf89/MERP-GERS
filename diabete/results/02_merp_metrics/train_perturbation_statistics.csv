@@ -1,0 +1,9 @@
+feature,IQR,minimum,maximum
+Pregnancies,5.0,0.0,13.0
+Glucose,41.0,57.0,198.0
+BloodPressure,16.0,24.0,122.0
+SkinThickness,6.0,7.0,60.0
+Insulin,67.0,16.0,744.0
+BMI,8.524999999999995,18.2,67.1
+DiabetesPedigreeFunction,0.38499999999999995,0.084,2.329
+Age,16.0,21.0,81.0

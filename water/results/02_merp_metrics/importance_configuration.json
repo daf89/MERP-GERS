@@ -1,0 +1,12 @@
+{
+    "dataset": "Water Potability",
+    "explainer": "XGBoost native TreeSHAP",
+    "model_output": "Raw margin",
+    "population": "VALIDATION",
+    "observations": 655,
+    "features": 9,
+    "maximum_additivity_error": 2.1848827600479126e-06,
+    "scipy_version": "1.16.3",
+    "model_sha256": "8c94f0eda2ab3d830da54183cfd865e87efb034652770af85de2b236014bbddf",
+    "test_used": false
+}

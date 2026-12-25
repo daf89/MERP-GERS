@@ -1,0 +1,18 @@
+{
+    "method": "Spearman",
+    "analysis_unit": "Feature",
+    "dimensions": [
+        "I",
+        "R",
+        "S",
+        "A",
+        "SD_R",
+        "SD_S"
+    ],
+    "n_features": 8,
+    "n_pairwise_relationships": 15,
+    "coverage_included": false,
+    "missing_value_handling": "Pairwise complete observations",
+    "interpretation": "Descriptive and exploratory",
+    "causal_inference": false
+}

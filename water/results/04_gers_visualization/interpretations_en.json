@@ -1,0 +1,90 @@
+{
+    "dataset": "Water Potability",
+    "population": "VALIDATION",
+    "generation_method": "Pre-authored LLM-assisted interpretations",
+    "scientific_status": "Exploratory and not independently validated",
+    "runtime_llm_calls": false,
+    "interpretations": {
+        "ph": {
+            "positive": "pH ranks first in importance, robustness and retraining stability.",
+            "warning": "Its intervention agreement ranks fifth. Robustness is evaluated only on observed pH values.",
+            "interpretation": "The model assigns substantial importance to pH, and its explanations are relatively resistant to the tested perturbations and retraining. However, the intervention agreement is less prominent, indicating that these properties should be examined separately.",
+            "suggestions": [
+                "Compare intervention agreement across alternative reference values.",
+                "Investigate whether missing pH measurements influence the observed attribution patterns."
+            ]
+        },
+        "Sulfate": {
+            "positive": "Sulfate ranks second in importance and stability, and third in robustness.",
+            "warning": "It has the lowest intervention agreement and the lowest robustness coverage.",
+            "interpretation": "Sulfate has relatively important and stable SHAP contributions, but their magnitudes agree weakly with those of prediction changes under median replacement. The agreement varies with both the intervention reference and the evaluated population.",
+            "suggestions": [
+                "Compare median, mean and quartile-based interventions.",
+                "Examine individual attribution and intervention changes separately for observed and initially missing values."
+            ]
+        },
+        "Chloramines": {
+            "positive": "Chloramines ranks third in importance and fourth in both robustness and stability.",
+            "warning": "Its intervention agreement ranks seventh.",
+            "interpretation": "Although Chloramines contributes substantially to the model output and exhibits relatively strong input robustness, its attribution ranking is less aligned with the intervention-effect ranking. Alternative reference values modify this agreement.",
+            "suggestions": [
+                "Examine observations showing substantial differences between attribution and intervention-effect rankings.",
+                "Evaluate the sensitivity to median and quartile-based reference values."
+            ]
+        },
+        "Solids": {
+            "positive": "Solids has the highest median-based intervention agreement and ranks third in stability.",
+            "warning": "Its intervention agreement decreases substantially under the lower-quartile reference.",
+            "interpretation": "Despite ranking fourth in SHAP importance, Solids has the strongest agreement between attribution magnitudes and model-output changes under median replacement. This contrast demonstrates the descriptive value of assessing importance and intervention agreement separately.",
+            "suggestions": [
+                "Compare median-based and lower-quartile interventions.",
+                "Investigate whether this contrast persists in another validation sample."
+            ]
+        },
+        "Hardness": {
+            "positive": "Hardness ranks second in robustness.",
+            "warning": "Its stability and intervention agreement ranks are lower than its robustness rank.",
+            "interpretation": "Hardness illustrates the distinction between resistance to small input perturbations and reproducibility across retrained models. The relatively high robustness score does not establish equivalent stability or agreement.",
+            "suggestions": [
+                "Examine attribution variability across the five bootstrap models.",
+                "Compare individual intervention effects with reference SHAP contributions."
+            ]
+        },
+        "Organic_carbon": {
+            "positive": "Organic carbon ranks third in median-based intervention agreement.",
+            "warning": "It has the lowest robustness and the largest robustness dispersion.",
+            "interpretation": "Its relatively strong intervention agreement coexists with a lower robustness score. The dispersion indicates heterogeneity in attribution sensitivity across validation observations. Agreement and robustness therefore describe different aspects of the explanation.",
+            "suggestions": [
+                "Identify observations with the largest attribution variations under input perturbations.",
+                "Examine the robustness decrease as perturbation intensity increases."
+            ]
+        },
+        "Conductivity": {
+            "positive": "Conductivity has complete robustness coverage and can be examined across all validation rows.",
+            "warning": "It ranks seventh in robustness and stability, and eighth in intervention agreement.",
+            "interpretation": "The median-based agreement is relatively low, but it changes under alternative intervention references, particularly the lower quartile. The choice of reference consequently affects the interpretation of this dimension.",
+            "suggestions": [
+                "Investigate the difference between median-based and lower-quartile intervention agreement.",
+                "Inspect explanations with substantial variation across perturbations and retrainings."
+            ]
+        },
+        "Turbidity": {
+            "positive": "Turbidity ranks second in median-based intervention agreement.",
+            "warning": "It ranks eighth in both robustness and stability. Agreement decreases under the upper-quartile reference.",
+            "interpretation": "Despite its relatively small average SHAP contribution, Turbidity exhibits relatively strong median-based agreement. However, its explanations are less resistant to input perturbations and retraining, and the agreement is reference-dependent.",
+            "suggestions": [
+                "Compare median and upper-quartile intervention effects.",
+                "Investigate observation-level variability under input perturbations and model retraining."
+            ]
+        },
+        "Trihalomethanes": {
+            "positive": "Trihalomethanes ranks fifth in robustness and fourth in intervention agreement.",
+            "warning": "It has the lowest importance and stability.",
+            "interpretation": "The relatively stronger robustness ranking contrasts with the lowest retraining stability. This indicates that input perturbation and model retraining assessments provide complementary descriptive information.",
+            "suggestions": [
+                "Examine attribution variability across bootstrap retrainings.",
+                "Investigate the effect of missing measurements and alternative intervention reference values."
+            ]
+        }
+    }
+}

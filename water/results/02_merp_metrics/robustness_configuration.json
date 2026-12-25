@@ -1,0 +1,24 @@
+{
+    "dataset": "Water Potability",
+    "calibration_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "perturbation_levels": [
+        0.01,
+        0.03,
+        0.05
+    ],
+    "main_level": 0.03,
+    "repetitions": 30,
+    "seed": 2026,
+    "perturbation": "One feature at a time",
+    "noise": "Gaussian",
+    "noise_sd": "Level multiplied by TRAIN IQR",
+    "bounds": "Observed TRAIN minimum and maximum",
+    "missing_values": "Preserved",
+    "aggregation_population": "Observed values of the perturbed feature",
+    "effective_perturbations_only": false,
+    "effective_intensity_denominator": "All eligible observed trials",
+    "dispersion": "Sample standard deviation",
+    "model_retrained": false,
+    "test_used": false
+}

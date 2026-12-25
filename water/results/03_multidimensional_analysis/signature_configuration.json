@@ -1,0 +1,16 @@
+{
+    "dataset": "Water Potability",
+    "dimensions": [
+        "I",
+        "R",
+        "S",
+        "A",
+        "SD_R",
+        "SD_S"
+    ],
+    "coverage_is_metadata": true,
+    "ranking_method": "Minimum rank, descending",
+    "composite_score": false,
+    "explanatory_profiles": false,
+    "evaluation_population": "VALIDATION"
+}

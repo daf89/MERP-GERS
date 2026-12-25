@@ -1,0 +1,11 @@
+Feature,Data_Type,Missing_Values,Missing_Percentage,Zero_Values,Unique_Values
+ph,float64,491,14.987789987789988,1,2785
+Hardness,float64,0,0.0,0,3276
+Solids,float64,0,0.0,0,3276
+Chloramines,float64,0,0.0,0,3276
+Sulfate,float64,781,23.84004884004884,0,2495
+Conductivity,float64,0,0.0,0,3276
+Organic_carbon,float64,0,0.0,0,3276
+Trihalomethanes,float64,162,4.945054945054945,0,3114
+Turbidity,float64,0,0.0,0,3276
+Potability,int64,0,0.0,1998,2

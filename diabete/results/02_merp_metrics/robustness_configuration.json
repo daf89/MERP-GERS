@@ -1,0 +1,33 @@
+{
+    "calibration_population": "TRAIN",
+    "evaluation_population": "VALIDATION",
+    "perturbation_levels": [
+        0.01,
+        0.03,
+        0.05
+    ],
+    "main_level": 0.03,
+    "repetitions": 30,
+    "seed": 2026,
+    "max_attempts": 100,
+    "change_tolerance": 1e-10,
+    "discrete_features": [
+        "Age",
+        "BloodPressure",
+        "Glucose",
+        "Insulin",
+        "Pregnancies",
+        "SkinThickness"
+    ],
+    "sentinel_features": [
+        "BMI",
+        "BloodPressure",
+        "Glucose",
+        "Insulin",
+        "SkinThickness"
+    ],
+    "effective_perturbations_only": true,
+    "dispersion": "Sample standard deviation",
+    "model_retrained": false,
+    "test_used": false
+}
