@@ -3,8 +3,18 @@ message: "Please cite this repository and the Git commit used. Project-level att
 title: "MERP–GERS: Multidimensional assessment and visualization of feature-level SHAP explanation reliability"
 type: software
 authors:
-  - name: "MERP-GERS project (daf89)"
-    website: "https://github.com/daf89/MERP-GERS"
+    - family-names: "Dafali"
+    given-names: "Sidi Mohamed"
+    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
+	
+	  - family-names: "Kissi"
+    given-names: "Mohamed"
+    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
+	
+	  - family-names: "El Beggar"
+    given-names: "Omar"
+    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
+	
 repository-code: "https://github.com/daf89/MERP-GERS"
 url: "https://github.com/daf89/MERP-GERS"
 abstract: "Experimental notebooks, configurations, results and GERS visualizations for multidimensional assessment of feature-level SHAP explanation reliability on Diabetes and Water Potability."
