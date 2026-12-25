@@ -411,7 +411,8 @@ environments.
 | Robustness Sensitivity | [CSV](diabete/results/03_multidimensional_analysis/robustness_sensitivity.csv) | [CSV](water/results/03_multidimensional_analysis/robustness_sensitivity.csv) |
 | Agreement Sensitivity | [CSV](diabete/results/03_multidimensional_analysis/agreement_sensitivity.csv) | [CSV](water/results/03_multidimensional_analysis/agreement_sensitivity.csv) |
 | Static GERS | [PNG](diabete/results/04_gers_visualization/GERS_Diabetes.png) | [PNG](water/results/04_gers_visualization/GERS_Water.png) |
-| Interactive GERS | [HTML](diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html) | [HTML](water/results/04_gers_visualization/GERS_Water_Interactive_EN.html) |
+| Interactive GERS (online) | [Launch Diabetes](https://daf89.github.io/MERP-GERS/diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html) | [Launch Water Potability](https://daf89.github.io/MERP-GERS/water/results/04_gers_visualization/GERS_Water_Interactive_EN.html) |
+| Standalone HTML file | [View/download HTML](diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html) | [View/download HTML](water/results/04_gers_visualization/GERS_Water_Interactive_EN.html) |
 
 ### Selected Quantitative Results
 
@@ -440,15 +441,33 @@ of a single importance-based ranking.
 
 ## 10. Interactive GERS Interfaces
 
-The repository provides two standalone interactive
-HTML visualizations in English.
+The repository provides two standalone interactive HTML visualizations in English. Both interfaces are publicly accessible via GitHub Pages.
 
-- [Interactive GERS — Diabetes](diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html)
+### 10.1 Launch the interactive interfaces online
 
-- [Interactive GERS — Water Potability](water/results/04_gers_visualization/GERS_Water_Interactive_EN.html)
+| Case study | Live interactive visualization |
+|---|---|
+| Diabetes | [Launch GERS — Diabetes](https://daf89.github.io/MERP-GERS/diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html) |
+| Water Potability | [Launch GERS — Water Potability](https://daf89.github.io/MERP-GERS/water/results/04_gers_visualization/GERS_Water_Interactive_EN.html) |
 
-To explore an interface, download the corresponding HTML
-file and open it directly in a web browser.
+Open either link directly in a modern web browser. No GitHub account, Python environment, or installation is required.
+
+### 10.2 Download and use offline
+
+| Case study | Standalone HTML source file |
+|---|---|
+| Diabetes | [GERS_Diabetes_Interactive_EN.html](diabete/results/04_gers_visualization/GERS_Diabetes_Interactive_EN.html) |
+| Water Potability | [GERS_Water_Interactive_EN.html](water/results/04_gers_visualization/GERS_Water_Interactive_EN.html) |
+
+To use an interface locally:
+
+1. Open the corresponding source file on GitHub and use the file download control (Download raw file), rather than saving the GitHub webpage.
+2. Alternatively, select **Code → Download ZIP** from the [repository home page](https://github.com/daf89/MERP-GERS), extract the archive, and navigate to the `results/04_gers_visualization/` folder of the desired experiment.
+3. Open the downloaded `.html` file directly in a web browser.
+
+The standalone HTML files contain their visualization dependencies and are designed for offline use. A network connection is needed to access the GitHub Pages versions, but no active LLM service is required for either mode.
+
+### 10.3 Interface functionality
 
 The interfaces provide:
 
@@ -464,11 +483,7 @@ The interfaces provide:
 - Suggested investigation paths.
 - Export of selected feature diagnostics.
 
-The HTML files contain their visualization dependencies
-and can be used offline.
-
-No active LLM service or internet connection is required
-when using the generated interfaces.
+The online interfaces visualize the committed experimental outputs; they do not retrain the models or recalculate MERP metrics at runtime.
 
 ---
 
@@ -540,9 +555,15 @@ Conference:
 
 ICEEMSIS 2026
 
-The final author list and complete bibliographic
-information should be updated in the citation file
-when confirmed.
+Authors (as recorded in CITATION.cff):
+
+- Sidi Mohamed Dafali
+- Mohamed Kissi
+- Omar El Beggar
+
+Affiliation: LIM Laboratory, Faculty of Sciences and Techniques of Mohammedia, Hassan II University of Casablanca, Morocco.
+
+The complete bibliographic reference for the conference paper can be added once the publication details are available.
 
 ---
 
