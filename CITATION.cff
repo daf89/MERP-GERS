@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the Git commit used. Project-level attribution is provisional; use the confirmed author list and publication details when available."
+title: "MERP–GERS: Multidimensional assessment and visualization of feature-level SHAP explanation reliability"
+type: software
+authors:
+  - name: "MERP-GERS project (daf89)"
+    website: "https://github.com/daf89/MERP-GERS"
+repository-code: "https://github.com/daf89/MERP-GERS"
+url: "https://github.com/daf89/MERP-GERS"
+abstract: "Experimental notebooks, configurations, results and GERS visualizations for multidimensional assessment of feature-level SHAP explanation reliability on Diabetes and Water Potability."
+keywords:
+  - explainable artificial intelligence
+  - SHAP
+  - explanation reliability
+  - robustness
+  - stability
+  - intervention agreement
+  - tabular data
