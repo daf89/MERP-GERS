@@ -1,23 +1,31 @@
 cff-version: 1.2.0
-message: "Please cite this repository and the Git commit used. Project-level attribution is provisional; use the confirmed author list and publication details when available."
+message: "If you use MERP-GERS in your research, please cite this repository."
+
 title: "MERP–GERS: Multidimensional assessment and visualization of feature-level SHAP explanation reliability"
+
 type: software
+
 authors:
-    - family-names: "Dafali"
+  - family-names: "Dafali"
     given-names: "Sidi Mohamed"
-    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
-	
-	  - family-names: "Kissi"
+    affiliation: "LIM Laboratory, Faculty of Sciences and Techniques of Mohammedia, Hassan II University of Casablanca, Morocco"
+
+  - family-names: "Kissi"
     given-names: "Mohamed"
-    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
-	
-	  - family-names: "El Beggar"
+    affiliation: "LIM Laboratory, Faculty of Sciences and Techniques of Mohammedia, Hassan II University of Casablanca, Morocco"
+
+  - family-names: "El Beggar"
     given-names: "Omar"
-    affiliation: "Lim Laboratory Faculty of Sciences and Techniques of Mohammedia University Hassan2 of Casablanca, Morocco"
-	
+    affiliation: "LIM Laboratory, Faculty of Sciences and Techniques of Mohammedia, Hassan II University of Casablanca, Morocco"
+
 repository-code: "https://github.com/daf89/MERP-GERS"
+
 url: "https://github.com/daf89/MERP-GERS"
+
+license: MIT
+
 abstract: "Experimental notebooks, configurations, results and GERS visualizations for multidimensional assessment of feature-level SHAP explanation reliability on Diabetes and Water Potability."
+
 keywords:
   - explainable artificial intelligence
   - SHAP
@@ -25,4 +33,5 @@ keywords:
   - robustness
   - stability
   - intervention agreement
+  - multidimensional assessment
   - tabular data
